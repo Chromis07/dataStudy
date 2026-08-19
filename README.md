@@ -1,3 +1,5 @@
+
+
 *from my Notion : https://www.notion.so/c07425a3fffa47d9a39313cc9afa5d51*
 
 # 데이터 분석 필요한 것들
@@ -54,7 +56,7 @@
 - Open data
 - Google Dataset search
 - Scientific data
-- Web scraping (Python - Beatiful Soup)
+- Web scraping (Python - Beautiful Soup)
 - 스스로 모으기!
 
 프로젝트 시에 논문을 잘 찾아보자
